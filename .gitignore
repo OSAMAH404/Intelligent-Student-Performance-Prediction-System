@@ -1,0 +1,43 @@
+# Data files (sensitive university data)
+*.csv
+*.xlsx
+*.xls
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Environment
+.env
+.venv
+venv/
+ENV/
+
+# IDE settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data directories
+Data/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Keep screenshots folder but ignore if you want to add more later
+# !screenshots/
+
+# Keep model files for sharing (remove this line if you want to exclude models too)
+# *.pkl
